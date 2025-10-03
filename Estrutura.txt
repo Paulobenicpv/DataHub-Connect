@@ -1,0 +1,33 @@
+DataHubConnect-Lite/
+│
+├─ 📁 CSharpApi.Api/                # Projeto C# (.NET 8 Minimal API)
+│   ├─ Program.cs                # Ponto de entrada da aplicação
+│   ├─ DataHub.Api.csproj       # Arquivo do projeto
+│   ├─ 📁 Controllers/           # (opcional) Rotas e endpoints
+│   ├─ 📁 Models/                # Record types e DTOs (SalesOrder, Item etc.)
+│   ├─ 📁 Services/              # Lógica de negócio, validações, cálculos
+│   └─ 📁 Utils/                 # Funções auxiliares, serialização, etc.
+│
+├─ 📁 python/                    # Scripts de processamento de dados
+│   ├─ kpi_process.py           # Calcula KPIs e gera gráficos
+│   ├─ anomaly_detection.py     # (opcional) Detecção de anomalias
+│   ├─ 📁 utils/                # Funções auxiliares para leitura/escrita
+│   └─ 📁 notebooks/            # (opcional) Jupyter notebooks para testes
+│
+├─ 📁 data/                      # Dados gerados e utilizados
+│   ├─ 📁 raw/                  # JSONs recebidos pela API
+│   └─ 📁 output/               # CSVs de saída, KPIs, gráficos etc.
+│
+├─ 📁 examples/                  # Exemplos de payloads para testes
+│   └─ sales_order.json
+│
+├─ 📁 docs/                      # Documentação do projeto
+│   ├─ README.md               # Guia geral
+│   ├─ API_REFERENCE.md        # Documentação dos endpoints
+│   └─ ROADMAP.md              # Roadmap e etapas do desenvolvimento
+│
+├─ 📁 scripts/                   # Scripts utilitários (setup, seed, etc.)
+│   └─ run_demo.ps1
+│
+├─ DataHubConnect.Lite.sln       # Solução Visual Studio
+└─ .gitignore                    # Ignorar arquivos temporários

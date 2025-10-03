@@ -1,0 +1,21 @@
+# Build/VS
+bin/
+obj/
+.vs/
+*.user
+*.suo
+/.idea/
+/.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data outputs
+data/output/
+*.csv
+*.png
+*.parquet
+*.db

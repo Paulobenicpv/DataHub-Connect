@@ -1,0 +1,11 @@
+CSharpApi.Api/ → Backend em C# responsável por receber dados e servir KPIs via API.
+
+python/ → Processamento de dados e geração de gráficos para insights.
+
+data/ → Local onde ficam os dados persistidos (entrada e saída).
+
+examples/ → JSONs de teste para validar a ingestão.
+
+docs/ → Tudo sobre documentação e instruções do projeto.
+
+scripts/ → Scripts de automação e testes rápidos.
